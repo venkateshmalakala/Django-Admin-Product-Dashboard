@@ -1,0 +1,16 @@
+{
+  "testCredentials": {
+    "superuser": {
+      "username": "admin",
+      "password": "AdminPass123!"
+    },
+    "electronicsStaff": {
+      "username": "electronics_staff",
+      "password": "ElectroPass123!"
+    },
+    "booksStaff": {
+      "username": "books_staff",
+      "password": "BooksPass123!"
+    }
+  }
+}
